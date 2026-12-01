@@ -43,6 +43,7 @@ Since January 2026, I’ve been deepening my skills in Rust, Go, and design syst
 - [**LoopDeck**](https://github.com/suprie/loopdeck): A local-first Rust/Tauri desktop tool that runs AI coding sessions and stores project decisions and session history alongside the code.
 - **BeeZee Coffee:** An offline Rust/SQLite desktop tool for recipe costing. It preserves historical ingredient costs when recipe versions change.
 - [**Takar Pakai**](https://github.com/suprie/claude-monitor): A native macOS menu bar app for exploring local token usage across coding tools such as Claude Code and Codex.
+- [**TinyThought**](https://tinythought.suprie.id/): A personal blog I built with Rust, Axum, and PostgreSQL.
 
 ## Education
 
