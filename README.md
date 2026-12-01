@@ -18,6 +18,7 @@ I have 16+ years of experience building iOS products across consumer apps, video
 
 | Role | Organization | Period |
 | --- | --- | --- |
+| Career Break: Independent Engineering Projects | Self-directed | Jan 2026 – Present |
 | Senior iOS Engineer | Tuntun Sekuritas Indonesia | Aug 2024 – Dec 2025 |
 | Senior Engineering Manager | Vidio, EMTEK Group | Nov 2021 – Feb 2024 |
 | Head of iOS | Vidio, EMTEK Group | Feb 2019 – Nov 2021 |
@@ -29,14 +30,19 @@ I have 16+ years of experience building iOS products across consumer apps, video
 ## Technical skills
 
 - **Mobile:** Swift, Objective-C, UIKit, SwiftUI, Combine, RxSwift, async/await
-- **Architecture and performance:** Modular architecture, MVVM, Clean Architecture, WebSocket, real-time streaming
+- **Architecture and performance:** Modular architecture, MVVM, Clean Architecture, design systems, WebSocket, real-time streaming
 - **Testing and delivery:** XCTest, unit and UI testing, Jenkins, Fastlane, TestFlight, Swift Package Manager
 - **Other languages and platforms:** Kotlin Multiplatform, Kotlin, Ruby, Rust, Go
 
-## Personal projects
+## Independent projects
 
-- [**Takar Pakai**](https://github.com/suprie/claude-monitor) — a native macOS app for exploring local token usage across AI coding tools.
-- [**LoopDeck**](https://github.com/suprie/loopdeck) — a desktop app that keeps project context in the repository and supports ongoing development loops.
+Since January 2026, I’ve been deepening my skills in Rust, Go, and design systems through independent projects. I’ve used these builds to practice reusable UI components, reliable data flows, and keeping historical records accurate as settings change.
+
+- [**Saben Dina**](https://apps.apple.com/id/app/saben-dina-habit-tracker/id6839920863): A released SwiftUI habit tracker for iPhone and iPad with offline tracking and optional iCloud sync. Changing a goal leaves earlier progress intact.
+- **Meldly:** A household organizer in development, with a SwiftUI iPhone app and a Go/PostgreSQL backend for shared tasks and reminders.
+- [**LoopDeck**](https://github.com/suprie/loopdeck): A local-first Rust/Tauri desktop tool that runs AI coding sessions and stores project decisions and session history alongside the code.
+- **BeeZee Coffee:** An offline Rust/SQLite desktop tool for recipe costing. It preserves historical ingredient costs when recipe versions change.
+- [**Takar Pakai**](https://github.com/suprie/claude-monitor): A native macOS menu bar app for exploring local token usage across coding tools such as Claude Code and Codex.
 
 ## Education
 
